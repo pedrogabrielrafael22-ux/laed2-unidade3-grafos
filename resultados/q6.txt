@@ -1,0 +1,26 @@
+=== Questao 6: menor rota Pau dos Ferros -> Joao Pessoa (Dijkstra, ate 30 km) ===
+Grafo RN+CE+PB: 574 vertices, 2368 arestas
+
+ #  | Municipio                    | UF |   Trecho   | Acumulado
+  1 | Pau dos Ferros               | RN |    0.00 km |    0.00 km
+  2 | Antônio Martins             | RN |   29.05 km |   29.05 km
+  3 | Catolé do Rocha             | PB |   26.66 km |   55.72 km
+  4 | São Bento                   | PB |   28.82 km |   84.54 km
+  5 | Serra Negra do Norte         | RN |   19.25 km |  103.79 km
+  6 | São João do Sabugi         | RN |   23.29 km |  127.08 km
+  7 | Várzea                      | PB |   17.51 km |  144.58 km
+  8 | São José do Sabugi         | PB |   26.13 km |  170.71 km
+  9 | Equador                      | RN |   18.73 km |  189.44 km
+ 10 | São Vicente do Seridó      | PB |   23.95 km |  213.39 km
+ 11 | Olivedos                     | PB |   22.60 km |  236.00 km
+ 12 | Pocinhos                     | PB |   19.96 km |  255.96 km
+ 13 | Montadas                     | PB |   17.46 km |  273.42 km
+ 14 | Matinhas                     | PB |   19.11 km |  292.53 km
+ 15 | Juarez Távora               | PB |   22.08 km |  314.61 km
+ 16 | Gurinhém                    | PB |   14.16 km |  328.78 km
+ 17 | Riachão do Poço            | PB |   16.47 km |  345.25 km
+ 18 | Cruz do Espírito Santo      | PB |   20.12 km |  365.37 km
+ 19 | João Pessoa                 | PB |   25.69 km |  391.06 km
+
+Distancia total: 391.06 km em 18 trechos.
+Menor limite de aresta que liga as duas cidades: 19.72 km

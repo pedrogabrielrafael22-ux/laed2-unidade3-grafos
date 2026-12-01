@@ -1,0 +1,5 @@
+Pau dos Ferros | codigo 2409407 | lat -6.102950 | lon -38.158300
+Mossoró | codigo 2408003 | lat -5.185750 | lon -37.347100
+
+Distancia: 135.86 km
+(linha reta sobre a esfera, nao e a distancia por rodovia)

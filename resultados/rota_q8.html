@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Questao 8</title><link rel='stylesheet' href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css'><script src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'></script><style>html,body,#mapa{height:100%;margin:0}</style></head><body><div id='mapa'></div><script>
+var pts=[
+[-6.423950,-36.639350,'1. Acari'],
+[-5.954100,-36.440700,'2. Bodo'],
+[-5.985350,-35.933300,'3. Barcelona'],
+[-6.215850,-35.387900,'4. Brejinho'],
+[-6.419300,-35.047900,'5. Baia Formosa'],
+[-6.195250,-35.204450,'6. Arez'],
+[-6.005900,-35.593800,'7. Bom Jesus'],
+[-5.670900,-35.786900,'8. Bento Fernandes'],
+[-5.642400,-36.516700,'9. Angicos'],
+[-5.484150,-36.650150,'10. Afonso Bezerra'],
+[-5.342750,-36.687700,'11. Alto do Rodrigues'],
+[-5.592250,-37.005600,'12. Assu'],
+[-5.021650,-37.004300,'13. Areia Branca'],
+[-5.081900,-37.627650,'14. Barauna'],
+[-5.628800,-37.865950,'15. Apodi'],
+[-6.208850,-38.314950,'16. Agua Nova'],
+[-6.365650,-37.984400,'17. Alexandria'],
+[-6.213250,-37.920050,'18. Antonio Martins'],
+[-6.156850,-37.748900,'19. Almino Afonso'],
+[-6.423950,-36.639350,'1. Acari'],
+];
+var m=L.map('mapa');L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; OpenStreetMap'}).addTo(m);var linha=L.polyline(pts.map(p=>[p[0],p[1]]),{color:'red'}).addTo(m);pts.slice(0,-1).forEach(p=>L.marker([p[0],p[1]]).addTo(m).bindTooltip(p[2],{permanent:true}));m.fitBounds(linha.getBounds());
+</script></body></html>

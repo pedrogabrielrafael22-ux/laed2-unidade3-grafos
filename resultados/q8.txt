@@ -1,0 +1,52 @@
+=== Questao 8: caixeiro viajante (19 municipios A/B do RN, saida em Acari) ===
+Grafo completo: 19 vertices, 171 arestas
+
+--- Vizinho mais proximo (comparacao) ---
+ #  | De                   -> Para                 |   Trecho  | Acumulado
+  1 | Acari                -> Bodo                 |  56.67 km |   56.67 km
+  2 | Bodo                 -> Angicos              |  35.66 km |   92.34 km
+  3 | Angicos              -> Afonso Bezerra       |  22.97 km |  115.31 km
+  4 | Afonso Bezerra       -> Alto do Rodrigues    |  16.26 km |  131.57 km
+  5 | Alto do Rodrigues    -> Assu                 |  44.81 km |  176.38 km
+  6 | Assu                 -> Areia Branca         |  63.45 km |  239.83 km
+  7 | Areia Branca         -> Barauna              |  69.37 km |  309.20 km
+  8 | Barauna              -> Apodi                |  66.29 km |  375.49 km
+  9 | Apodi                -> Almino Afonso        |  60.13 km |  435.61 km
+ 10 | Almino Afonso        -> Antonio Martins      |  19.93 km |  455.55 km
+ 11 | Antonio Martins      -> Alexandria           |  18.38 km |  473.93 km
+ 12 | Alexandria           -> Agua Nova            |  40.48 km |  514.41 km
+ 13 | Agua Nova            -> Barcelona            | 264.50 km |  778.91 km
+ 14 | Barcelona            -> Bom Jesus            |  37.61 km |  816.52 km
+ 15 | Bom Jesus            -> Brejinho             |  32.61 km |  849.13 km
+ 16 | Brejinho             -> Arez                 |  20.41 km |  869.54 km
+ 17 | Arez                 -> Baia Formosa         |  30.33 km |  899.87 km
+ 18 | Baia Formosa         -> Bento Fernandes      | 116.63 km | 1016.50 km
+ 19 | Bento Fernandes      -> Acari                | 126.08 km | 1142.58 km
+Distancia total: 1142.58 km
+
+--- Rota OTIMA (Held-Karp) ---
+ #  | De                   -> Para                 |   Trecho  | Acumulado
+  1 | Acari                -> Bodo                 |  56.67 km |   56.67 km
+  2 | Bodo                 -> Barcelona            |  56.22 km |  112.89 km
+  3 | Barcelona            -> Brejinho             |  65.52 km |  178.42 km
+  4 | Brejinho             -> Baia Formosa         |  43.86 km |  222.28 km
+  5 | Baia Formosa         -> Arez                 |  30.33 km |  252.61 km
+  6 | Arez                 -> Bom Jesus            |  47.92 km |  300.53 km
+  7 | Bom Jesus            -> Bento Fernandes      |  42.94 km |  343.47 km
+  8 | Bento Fernandes      -> Angicos              |  80.82 km |  424.29 km
+  9 | Angicos              -> Afonso Bezerra       |  22.97 km |  447.26 km
+ 10 | Afonso Bezerra       -> Alto do Rodrigues    |  16.26 km |  463.53 km
+ 11 | Alto do Rodrigues    -> Assu                 |  44.81 km |  508.33 km
+ 12 | Assu                 -> Areia Branca         |  63.45 km |  571.78 km
+ 13 | Areia Branca         -> Barauna              |  69.37 km |  641.15 km
+ 14 | Barauna              -> Apodi                |  66.29 km |  707.44 km
+ 15 | Apodi                -> Agua Nova            |  81.40 km |  788.84 km
+ 16 | Agua Nova            -> Alexandria           |  40.48 km |  829.32 km
+ 17 | Alexandria           -> Antonio Martins      |  18.38 km |  847.70 km
+ 18 | Antonio Martins      -> Almino Afonso        |  19.93 km |  867.63 km
+ 19 | Almino Afonso        -> Acari                | 126.18 km |  993.81 km
+Distancia total: 993.81 km
+
+A rota otima e 148.77 km mais curta que a gulosa.
+
+Mapa: build/rota_q8.html | CSV: build/rota_q8.csv

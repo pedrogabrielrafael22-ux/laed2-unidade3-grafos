@@ -1,0 +1,14 @@
+=== Questao 2: 10 municipios mais proximos de Pau dos Ferros ===
+(573 municipios de RN, PB e CE analisados)
+
+Pos | Municipio                    | UF | Codigo  | Distancia
+  1 | Francisco Dantas             | RN | 2403905 |     9.38 km
+  2 | São Francisco do Oeste      | RN | 2411908 |    12.58 km
+  3 | Rafael Fernandes             | RN | 2410504 |    13.21 km
+  4 | Encanto                      | RN | 2403301 |    16.80 km
+  5 | Portalegre                   | RN | 2410207 |    17.13 km
+  6 | Serrinha dos Pintos          | RN | 2413557 |    18.87 km
+  7 | Ereré                       | CE | 2304277 |    19.31 km
+  8 | Marcelino Vieira             | RN | 2407302 |    19.84 km
+  9 | Água Nova                   | RN | 2400406 |    20.94 km
+ 10 | Taboleiro Grande             | RN | 2413805 |    22.96 km

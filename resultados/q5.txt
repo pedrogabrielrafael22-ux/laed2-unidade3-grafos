@@ -1,0 +1,7 @@
+=== Questao 5: rota Pau dos Ferros -> Natal (BFS, ate 20 km) ===
+Grafo do RN: 167 vertices, 318 arestas
+
+A BFS alcancou 40 de 167 municipios.
+
+NAO existe rota: conexoes de ate 20 km nao sao suficientes
+para ligar Pau dos Ferros a Natal.

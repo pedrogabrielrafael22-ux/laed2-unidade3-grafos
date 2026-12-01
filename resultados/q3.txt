@@ -1,0 +1,13 @@
+=== Questao 3: ate 100 km de Mossoro E de Pau dos Ferros ===
+
+Municipio                    | ate Mossoro | ate Pau dos Ferros
+Apodi                        |    75.67 km |    61.85 km
+Campo Grande                 |    79.22 km |    96.03 km
+Caraúbas                    |    70.67 km |    72.90 km
+Felipe Guerra                |    52.18 km |    83.70 km
+Itaú                        |    94.38 km |    41.73 km
+Janduís                     |    91.14 km |    76.38 km
+Olho d'Água do Borges       |    97.06 km |    51.31 km
+Severiano Melo               |    95.15 km |    41.94 km
+
+Total: 8 municipios (de 167 do RN).
