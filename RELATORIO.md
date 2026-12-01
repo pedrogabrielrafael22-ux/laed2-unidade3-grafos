@@ -3,7 +3,7 @@
 **Disciplina:** Laboratório de Algoritmos e Estruturas de Dados II — UFERSA
 **Professor:** Kennedy Lopes
 **Integrantes:** Pedro Gabriel Rafael de Freitas, Rubens Guilherme Lopes do Nascimento e Luan Kauê Rodrigues da Silva. 
-**Repositório:** _(link do GitHub)_
+**Repositório:** https://github.com/pedrogabrielrafael22-ux/laed2-unidade3-grafos
 
 ---
 
