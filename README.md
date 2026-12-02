@@ -29,3 +29,4 @@ https://drive.google.com/file/d/1-zm0U9U642zVm85986OY5losHHhoe2qD/view?usp=shari
 
 3. Apresentação do trabalho e da biblioteca:
 https://drive.google.com/file/d/18eWbVprSUcqOBNfs430Zs6SppyGp7hgD/view?usp=sharing
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=88e788&section=footer"/>⠀
