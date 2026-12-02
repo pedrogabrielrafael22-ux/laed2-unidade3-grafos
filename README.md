@@ -1,3 +1,5 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=88e788&section=header"/>
+
 # Atividade 03
 
 Esta pasta contém uma biblioteca em C para consultar municípios brasileiros usando a API do IBGE.
