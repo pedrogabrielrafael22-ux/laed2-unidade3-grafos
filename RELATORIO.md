@@ -27,6 +27,7 @@ Dos 5571 municípios listados pela API, 5570 foram obtidos com sucesso. O munic�
 | `include/`, `lib/` | Biblioteca IBGE fornecida pelo professor |
 | `src/baixar_dados.c` | Baixa os municípios com a biblioteca e salva em `dados/municipios.csv` |
 | `src/questao1.c` … `src/questao8.c` | Uma solução por questão |
+| `src/municipios`, `src/grafo`, `src/caixeiro` (`.h` / `.c`) | Bibliotecas com as funções do trabalho, para reutilizar em outros programas |
 | `build/` | Executáveis |
 | `resultados/` | Saída de cada questão |
 
@@ -314,4 +315,23 @@ done
 
 # Executar
 ./build/questao1    # e assim por diante
+```
+
+### Bibliotecas do trabalho
+
+As funções usadas nas questões também foram organizadas em bibliotecas em `src/`:
+
+| Biblioteca | Conteúdo |
+| --- | --- |
+| `municipios.h` / `.c` | `Cidade`, `haversine`, `distancia`, `carregar`, `buscar` |
+| `grafo.h` / `.c` | `montarGrafo`, `bfs`, `dfs`, `dijkstra`, `limiteMinimo`, `grau`, `imprimirCaminho` |
+| `caixeiro.h` / `.c` | `caixeiroOtimo` (Held-Karp), `caixeiroGuloso`, `imprimirRota` |
+
+Para compilar um programa que use as bibliotecas (ex.: `main.c` na raiz):
+
+```bash
+gcc -std=c11 -Wall -Wextra -Wpedantic -Iinclude -Isrc main.c \
+    src/municipios.c src/grafo.c src/caixeiro.c \
+    -Llib -libge -Wl,-rpath,'$ORIGIN/../lib' -lm -o build/main
+./build/main
 ```
